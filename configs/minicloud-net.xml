@@ -1,0 +1,9 @@
+<network>
+  <name>minicloud-net</name>
+  <bridge name='virbr-mc' stp='on' delay='0'/>
+  <ip address='172.28.50.1' netmask='255.255.255.0'>
+    <dhcp>
+      <range start='172.28.50.10' end='172.28.50.200'/>
+    </dhcp>
+  </ip>
+</network>

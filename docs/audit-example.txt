@@ -1,0 +1,22 @@
+Extrait réel anonymisé des requêtes terminées (UUID masqués).
+timestamp | actor | method | endpoint | status_code
+2026-12-02T13:40:50.205819+00:00 | viewer | GET | /api/resources | 200
+2026-12-02T13:40:48.477126+00:00 | viewer | GET | /api/vms | 200
+2026-12-02T13:40:48.021190+00:00 | viewer | POST | /api/auth/login | 200
+2026-12-02T13:40:42.935611+00:00 | operator | GET | /api/storage | 200
+2026-12-02T13:40:42.031189+00:00 | operator | GET | /api/resources | 200
+2026-12-02T13:40:41.078140+00:00 | operator | GET | /api/vms | 200
+2026-12-02T13:40:40.757856+00:00 | operator | POST | /api/auth/login | 200
+2026-12-02T13:40:36.509003+00:00 | admin | GET | /api/vms | 200
+2026-12-02T13:40:15.250514+00:00 | admin | GET | /api/resources | 200
+2026-12-02T13:40:15.245019+00:00 | admin | GET | /api/vms | 200
+2026-12-02T13:40:14.424371+00:00 | admin | GET | /api/resources | 200
+2026-12-02T13:40:14.418593+00:00 | admin | GET | /api/vms | 200
+2026-12-02T13:40:11.906784+00:00 | admin | GET | /api/resources | 200
+2026-12-02T13:40:10.769341+00:00 | admin | GET | /api/storage | 200
+2026-12-02T13:40:10.764737+00:00 | admin | GET | /api/vms | 200
+2026-12-02T13:40:08.950956+00:00 | admin | GET | /api/storage | 200
+2026-12-02T13:40:00.368156+00:00 | admin | GET | /api/resources | 200
+2026-12-02T13:40:00.362668+00:00 | admin | GET | /api/vms | 200
+2026-12-02T13:39:59.345644+00:00 | admin | GET | /api/resources | 200
+2026-12-02T13:39:59.324201+00:00 | admin | GET | /api/vms | 200

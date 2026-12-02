@@ -1,0 +1,13 @@
+[Unit]
+Description=MiniCloud KVM - interface et API locales
+
+[Service]
+Type=simple
+WorkingDirectory=%h/minicloud-kvm
+ExecStart=%h/minicloud-kvm/.venv/bin/python -m uvicorn backend.web:app --host 127.0.0.1 --port 8000 --workers 1
+Restart=on-failure
+RestartSec=3
+UMask=0077
+
+[Install]
+WantedBy=default.target

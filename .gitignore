@@ -1,0 +1,27 @@
+
+# MiniCloud local runtime
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+frontend/dist/
+*.bak
+*.bak.*
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pem
+*.key
+*.qcow2
+*.iso
+*.img
+*.raw
+*.zip
+*.tar*
+configs/managed-vms.json
+**/jwt-secret
+**/api-token
+**/minicloud-demo

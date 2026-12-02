@@ -1,0 +1,11 @@
+[Unit]
+Description=MiniCloud KVM - Protection de l'hyperviseur
+After=libvirtd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/minicloud-firewall
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
