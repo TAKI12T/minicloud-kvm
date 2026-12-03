@@ -1,0 +1,47 @@
+1. Organisation et contributions du groupe
+
+Le projet MiniCloud KVM a été réalisé de manière collaborative par les quatre membres du groupe. Nous avons choisi de centraliser le développement sur un seul ordinateur et un environnement Google Cloud commun afin de faciliter l'intégration des composants, la coordination du travail et la réalisation des tests.
+
+Bien que chaque membre ait principalement travaillé sur un domaine spécifique, l'ensemble des membres a participé aux différentes phases du projet, notamment la conception, le développement, les configurations techniques, la résolution des problèmes, les tests et la validation finale.
+
+Yassine TAKI — Infrastructure et automatisation
+
+Mise en place de l'environnement Google Cloud et de la virtualisation imbriquée.
+
+Configuration de l'hyperviseur KVM et de Libvirt.
+
+Participation au développement du mécanisme de déploiement automatisé des machines virtuelles avec Cloud-init.
+
+Intégration et mise en service de la solution.
+
+Fatima EL MOURTAJI — Interface utilisateur et intégration
+
+Participation à la conception de l'interface web.
+
+Intégration des fonctionnalités d'administration des machines virtuelles.
+
+Vérification de la communication entre le frontend et le backend.
+
+Tests fonctionnels et validation de l'expérience utilisateur.
+
+Oussama LABANI — Backend et gestion des ressources
+
+Participation au développement et à l'intégration de l'API REST.
+
+Gestion des ressources CPU, RAM et stockage.
+
+Participation à la configuration des volumes et à la gestion des snapshots.
+
+Tests des fonctionnalités de virtualisation.
+
+Daoud ECH CHAOUY — Sécurité et réseau
+
+Participation à la configuration du réseau privé et des mécanismes d'isolation.
+
+Mise en place et validation des mécanismes d'authentification et de contrôle d'accès RBAC.
+
+Participation à la journalisation des opérations et à la gestion des erreurs.
+
+Tests de sécurité et validation des permissions.
+
+Cette répartition correspond aux domaines de contribution principaux. Elle ne constitue pas une séparation exclusive des tâches, puisque les quatre membres ont collaboré sur l'ensemble du projet, partagé leurs connaissances et participé à la validation de la solution.
